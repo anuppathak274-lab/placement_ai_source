@@ -1,0 +1,1 @@
+Built a machine learning app that predicts campus placement odds from student profiles, explains each prediction, and simulates how added projects or internships change the result. Includes a fairness audit and a live dashboard that updates in real time as an audience submits responses via QR code.
