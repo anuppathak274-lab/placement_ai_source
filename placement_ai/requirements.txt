@@ -1,0 +1,9 @@
+streamlit>=1.37
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+xgboost>=2.0
+shap>=0.45
+plotly>=5.20
+qrcode[pil]>=7.4
+joblib>=1.3

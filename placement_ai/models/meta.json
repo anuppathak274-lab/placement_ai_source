@@ -1,0 +1,63 @@
+{
+  "data_source": "synthetic",
+  "n_rows": 6000,
+  "model_name": "scikit-learn HistGradientBoosting (monotonic; xgboost not installed)",
+  "trained_at": "2026-11-30T04:59:39+00:00",
+  "features": [
+    "cgpa",
+    "projects",
+    "internships",
+    "coding_hours",
+    "communication",
+    "certifications",
+    "hackathons",
+    "branch_code"
+  ],
+  "labels": {
+    "cgpa": "CGPA",
+    "projects": "Projects",
+    "internships": "Internships",
+    "coding_hours": "Coding practice (hrs/week)",
+    "communication": "Communication skill (1-10)",
+    "certifications": "Certifications",
+    "hackathons": "Hackathons",
+    "branch_code": "Branch"
+  },
+  "typical": {
+    "cgpa": 7.5,
+    "projects": 2.0,
+    "internships": 1.0,
+    "coding_hours": 5.0,
+    "communication": 6.0,
+    "certifications": 1.0,
+    "hackathons": 0.0,
+    "branch_code": 0
+  },
+  "metrics": {
+    "placed": {
+      "auc_gbm": 0.825127930050006,
+      "auc_logreg_baseline": 0.8268566619828623,
+      "brier_gbm": 0.15890562181445533,
+      "base_rate": 0.6463333333333333
+    },
+    "product": {
+      "auc_gbm": 0.8440059997692397,
+      "auc_logreg_baseline": 0.8552086938963886,
+      "brier_gbm": 0.09367749689205523,
+      "base_rate": 0.15466666666666667
+    }
+  },
+  "importance": {
+    "method": "permutation importance (AUC drop)",
+    "values": {
+      "cgpa": 50.65096915118817,
+      "internships": 17.84788571446914,
+      "branch_code": 10.963598049018506,
+      "coding_hours": 8.974739636413862,
+      "projects": 6.040403100128237,
+      "communication": 4.125693540543541,
+      "certifications": 1.174745735237246,
+      "hackathons": 0.2219650730012947
+    }
+  }
+}
